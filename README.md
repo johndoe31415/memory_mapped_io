@@ -8,6 +8,7 @@ haben (OUTPUT). Jeder andere Wert ist ein undefinierter Zustand. Wenn der Pin
 im Output Type "OUTPUT" ist, gibt "Output Value" an, ob der Ausgang LOW (0)
 oder HIGH (1) ist.
 
+```
 Register: OMODE
 Offset: 0x3c
 Bit [31:31]  Output Value Pin 7
@@ -26,7 +27,7 @@ Bit [7:7]    Output Value Pin 1
 Bit [6:4]    Output Type Pin 1
 Bit [3:3]    Output Value Pin 0
 Bit [2:0]    Output Type Pin 0
-
+```
 
 
 ## UART
@@ -35,6 +36,7 @@ DATA. Daten werden gesendet indem sie erst in DATA geschrieben werden, dann das
 TRIGGER Bit im CTRL-Register auf 1 gesetzt wird und dann gewartet wird, bis das
 BUSY-Flag auf 0 fällt.
 
+```
 Register: CTRL
 Offset: 0x78
 Bit [31:31] UARTEN   Gibt an ob das UART aktiviert (1) oder deaktiviert (0) ist
@@ -45,18 +47,19 @@ Bit [0:0] BUSY       Gibt an, ob das UART gerade noch mit Senden beschäftigt is
 Register: DATA
 Offset: 0x1ac
 Bit [7:0] Bytewert der gesendet werden soll
-
+```
 
 ## Memory Map
 Ihr Microcontroller hat drei GPIOs GPIOA, GPIOB und GPIOC sowie zwei UARTs
 UART1 und UART2. Diese sind an folgenden Adressen gemapped:
 
+```
 0x5000a000  GPIOA
 0x5000b000  GPIOB
 0x5000c000  GPIOC
 0x6a003000  UART1
 0x6a004000  UART2
-
+```
 
 ## Übungsaufgabe
 1. Schreiben Sie eine Funktion, die PinB5 und PinB6 als INPUT konfiguriert
@@ -79,6 +82,7 @@ Sie Ihren Code in "main.c" an der angegebenen stelle platzieren finden Sie nach
 der Ausführung eine Zusammenfassung, wie die Register konfiguriert sind, z.B.
 wenn Sie gar nichts machen:
 
+```
 Status of GPIOA:
    GPIOA Pin 0: UNDEFINED
    GPIOA Pin 1: UNDEFINED
@@ -124,3 +128,4 @@ Status of UART2:
 Status: INACTIVE
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```
