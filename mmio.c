@@ -63,8 +63,11 @@ static void mmio_uart_dump(void *base_addr, const char *peripheral_name) {
 		if ((ctrl >> 0) & 1) {
 			printf("Currently busy with sending ");
 			printf("0x%x", *data_reg & 0xff);
+		} else if ((ctrl >> 8) & 1) {
+			printf("Currently triggered sending ");
+			printf("0x%x", *data_reg & 0xff);
 		} else {
-			printf("Currently not busy");
+			printf("Currently not busy/triggered");
 		}
 	} else {
 		printf("INACTIVE");

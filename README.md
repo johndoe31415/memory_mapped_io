@@ -65,12 +65,12 @@ UART1 und UART2. Diese sind an folgenden Adressen gemapped:
 1. Schreiben Sie eine Funktion, die PinB5 und PinB6 als INPUT konfiguriert
    sowie PinC4 und PinC7 als OUTPUT konfiguriert. PinC4 soll LOW sein, PinC7
    HIGH.
-2. Schreiben Sie eine Funktion, die UART2 aktiviert und danach das Senden eines
-   Bytes, das der Funktion als Argument übergeben wurde, triggert. Die Funktion
-   soll so lange warten, bis das Senden vollendet wurde, bevor sie zurückkehrt.
-3. Mit einem Debugger lesen Sie das CTRL Register eines UART aus. Dies gibt den
+2. Mit einem Debugger lesen Sie das OMODE Register eines GPIO aus. Dies gibt den
    Wert 0x355d5305 zurück. In welchem Zustand befinden sich die einzelnen Pins
    des GPIO Ports?
+3. Schreiben Sie eine Funktion, die UART2 aktiviert und danach das Senden eines
+   Bytes, das der Funktion als Argument übergeben wurde, triggert. Die Funktion
+   soll so lange warten, bis das Senden vollendet wurde, bevor sie zurückkehrt.
 
 
 ## Testumgebung
